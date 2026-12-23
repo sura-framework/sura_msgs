@@ -25,6 +25,8 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/SuraVelocityCommand.msg"
   "msg/DVLBeam.msg"
   "msg/DVL.msg"
+  "msg/MultibeamDetection.msg"
+  "msg/MultibeamPing.msg"
   "srv/ClearControllerIntents.srv"
   "srv/ControllerInterlock.srv"
   DEPENDENCIES builtin_interfaces geometry_msgs std_msgs
